@@ -335473,5 +335473,43 @@
     ],
     "quality": "verified",
     "source": "Nutzermeldung, Packungsangabe (foodsub-A6DE3661-5892-46B7-B2B3-1E996B9D90FD, 2026-11-09)"
+  },
+  {
+    "id": "sportness-protein-peanut-butter-cups",
+    "name": "Protein Peanut Butter Cups",
+    "names": {
+      "de": "Protein Peanut Butter Cups",
+      "en": "Protein peanut butter cups",
+      "tr": "Proteinli yer fıstığı ezmeli kaplar"
+    },
+    "type": "item",
+    "barcode": "4070765052824",
+    "synonyms": [
+      "Sportness Protein Peanut Butter Cups",
+      "dm Sportness Protein Peanut Butter Cups"
+    ],
+    "cuisine": "de",
+    "category": "Snack",
+    "is_packaged_product": true,
+    "per100g": {
+      "kcal": 533,
+      "protein": 28.0,
+      "carbs": 25.7,
+      "fat": 40.0,
+      "fiber": 0.7,
+      "sugar": 4.3
+    },
+    "portion": {
+      "label": "1 Packung (2 Stück)",
+      "grams": 42
+    },
+    "ingredients": [
+      {
+        "name": "Protein Peanut Butter Cups",
+        "grams": 100
+      }
+    ],
+    "quality": "verified",
+    "source": "dm.de, Sportness Protein Peanut Butter Cups, https://www.dm.de/p/d/1712820/sportness-protein-peanut-butter-cups, dm-Art.-Nr. 1712820, GTIN 4070765052824, Stand 2026-12-25. KH brutto: 25 g verfügbare KH + 0,7 g Ballaststoffe = 25,7 g. Nutzermeldung foodsub-D07AD0AD-D971-4D19-BC16-B390B77E4E79 (2026-11-11), Marke dm Sportness."
   }
 ]
